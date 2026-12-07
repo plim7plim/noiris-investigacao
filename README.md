@@ -4,6 +4,20 @@ Registro de um ARG da LoopGarden. Atualizado em 7 de dezembro de 2026. As fichas
 
 ![Colagem da investigação e do perfil do Spotify](assets/story.png)
 
+## Onde chegamos
+
+A primeira trama levou dos binários e das faixas de **NOIRIS** ao **Projeto Eclipse**. O pacote abriu e revelou o memorando Umbra e a carta para Iris. O último acompanhamento registrado segue sem resposta de Iris. Na fase **LOOPS**, restauramos o cartão de operativo, confirmamos **ECO** em *ROOMS* e registramos a secretária de *Call to Memory* e duas gravações da Monad no Arquivo.
+
+A gravação **SR-004** aponta para **DO-003** como o documento que traz o telefone da Monad. Já temos um **aviso da Monad com esse mesmo número**. Falta confirmar se o Arquivo cataloga esse aviso como DO-003. O destino de Arthur, o papel da Keystone, a referência à lanterna e o significado do cubo de *Sonsonate* seguem em aberto. [Aviso da Monad](assets/galeria/documentos/monad-lang.png) · [Ficha SR-004](https://noiris.org/archive/drawer/sr#SR-004)
+
+Atingimos o ponto de LOOPS publicado no Reddit e avançamos até registrar pistas no Arquivo. A posição do grupo no Discord segue sem confirmação. [Discussão pública](https://www.reddit.com/r/MYSTERYSOLVERSATWORK/comments/1lgrofd/loopgarden/)
+
+## Imagens e documentos
+
+A galeria reúne **43 imagens individuais** e um painel geral. Inclui o dossiê de Iris, o diário, a Carta A, as partituras, os espectrogramas, as referências do Spotify, os fragmentos de LOOPS e as colagens. [Abrir a galeria](GALERIA.md)
+
+Os dois documentos do segundo envelope também estão disponíveis aqui. [Carta A em PDF](assets/projeto-eclipse/carta-a.pdf) · [Memorando Umbra em RTF](assets/projeto-eclipse/memorando-umbra.rtf)
+
 ## NOIRIS — envelope E-01
 
 - O perfil do Spotify dizia “Have you been paying attention?”. O binário legível no print, `01101100 01101111 01101111 01110000 01100111 01100001 01110010 01100100 01100101 01101110 00101110`, decodifica para `loopgarden.`. A imagem não mostra o restante.
@@ -31,6 +45,10 @@ Registro de um ARG da LoopGarden. Atualizado em 7 de dezembro de 2026. As fichas
 
 As dez faixas integrais foram analisadas a partir da [playlist oficial](https://www.youtube.com/playlist?list=OLAK5uy_li1gK5MwQaIEfPxVXLkxSf9SWoZVK2k9k). O [tópico do Reddit](https://www.reddit.com/r/MYSTERYSOLVERSATWORK/comments/1lgrofd/loopgarden/) apontou o DTMF e o Morse. O [canal de investigação no Discord](https://discord.com/channels/1088441625136599112/1330858120741785662) forneceu as leituras dos telefonemas.
 
+## Fragmentos dos arquivos de LOOPS
+
+Cinco fragmentos do bilhete foram reunidos em uma montagem parcial. A galeria também registra os materiais auxiliares Ambitus, byanyothername e FEAR NOT. A leitura completa do bilhete segue pendente. [Fragmentos e montagem](GALERIA.md#arquivos-de-loops)
+
 ## Registros confirmados no Archive Desk
 
 | Fichas | Material |
@@ -45,8 +63,8 @@ O cartão foi restaurado no Chrome. As palavras de recuperação e o link de ace
 
 ## Próxima etapa
 
-1. Localizar **DO-003**, o documento que, segundo SR-004, traz impresso o número da Monad.
-2. Revisar a transcrição **TR-002** e procurar a partitura **SC-001**. Investigadores no Discord associam SC-001 ao arquivo `sheet_music_scan.png` do Lang Archive; ainda não confirmamos com o original.
+1. Conferir se o aviso com o telefone da Monad corresponde a **DO-003** no catálogo.
+2. Revisar a transcrição **TR-002** e confirmar a referência **SC-001**. Já temos o [scan da partitura do Lang Archive](assets/galeria/documentos/sheet_music_scan.png). Falta verificar a associação com a ficha indicada pelos investigadores no Discord.
 3. Investigar o encarte de LOOPS e o sentido do cubo de Sonsonate. As fotografias públicas do vinil que vimos não mostram um encarte legível.
 4. Manter em aberto a lanterna, a Keystone e o identificador `245444`. A frase da secretária é de [Wittgenstein, proposição 4.1212](https://www.wittgensteinnachlass.com/en/w-tlp/), mas o catálogo rejeitou sua numeração como código.
 
